@@ -222,6 +222,8 @@
         データドリブンなスマートビルから、AIが支援・判断・協調するAIネイティブなスマートビルへの進化、そして産業全体での普及に向けた標準化・OSSの役割について解説します。
 
         キーワード: **スマートビル**, **データ活用**, **AI**
+      slides:
+        - link: https://drive.google.com/file/d/1pPR7zyiTdBOEwD7HM3rY4M03uFp10IN2/view
     - title: 適産適消で実現するモビリティAI時代のグリーンコンピューティング
       time: "16:45"
       type: 講演
